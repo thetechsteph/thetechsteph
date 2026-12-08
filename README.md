@@ -20,4 +20,3 @@ Learn by building. Experiment without limits. Keep exploring.
 Find Me Around the Web
 
 * Portfolio: The Tech Steph
-* GitHub: @thetechsteph
