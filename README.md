@@ -3,8 +3,9 @@
 
 Explore · Build · Learn · Repeat
 
-<br/>
-<img src="https://raw.githubusercontent.com/MarikIshtar007/MarikIshtar007/master/clouds.gif" width="180" alt="Floating clouds" />
+
+<img src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" width="180" alt="Pixel animation" />
+
 </div>
 <br/>
 
@@ -43,8 +44,6 @@ Tools & Technologies
 &nbsp;
 <img src="https://cdn.simpleicons.org/tailwindcss/666666" height="30" alt="Tailwind CSS" />
 
-<br/><br/>
-
 <img src="https://cdn.simpleicons.org/nodedotjs/666666" height="30" alt="Node.js" />
 &nbsp;
 <img src="https://cdn.simpleicons.org/python/666666" height="30" alt="Python" />
@@ -65,13 +64,10 @@ One project at a time. One lesson at a time.
 
 Explore the journey →
 
-Find me around the web
 
 <div align="center">
 
-<div align="center">
-  <sub>thetechsteph</sub>
-</div>
+  <a href="https://x.com/thetechsteph">X (Twitter)</a>
 
 <img src="https://capsule-render.vercel.app/api?type=transparent&height=70&text=thetechsteph&fontSize=22&fontColor=888888&animation=fadeIn" width="100%" />
 
