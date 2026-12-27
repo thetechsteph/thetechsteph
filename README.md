@@ -25,6 +25,8 @@ What I’m exploring
 * Software Engineering
 * Emerging technologies
 
+<br></br>
+
 Tools & Technologies
 
 <div align="center">
