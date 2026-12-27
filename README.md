@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=100&text=Stephanie%20Dominic&fontSize=38&fontColor=000000&fontAlignY=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=100&text=Stephanie%20Dominic&fontSize=38&fontColor=ddd&fontAlignY=50" width="100%" />
 
 Explore · Build · Learn · Repeat
 
