@@ -3,9 +3,6 @@
 
 Explore · Build · Learn · Repeat
 
-
-<img src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" width="180" alt="Pixel animation" />
-
 </div>
 <br/>
 
@@ -55,6 +52,7 @@ Tools & Technologies
 <img src="https://cdn.simpleicons.org/vite/666666" height="30" alt="Vite" />
 
 </div>
+ <br></br>
 
 100 Projects 🎯
 
