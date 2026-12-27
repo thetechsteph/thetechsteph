@@ -16,6 +16,8 @@ I’ve been exploring code since I was 8, and I enjoy experimenting with technol
 
 My interests span across software development, with a particular interest in Artificial Intelligence & Machine Learning.
 
+<br></br>
+
 What I’m exploring
 
 * Artificial Intelligence & Machine Learning
