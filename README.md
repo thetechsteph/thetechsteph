@@ -1,36 +1,30 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/thetechsteph/thetechsteph/main/assets/cloud.gif" width="150" alt="Floating clouds" />
+<img src="assets/cloud.gif" width="180" alt="Floating clouds" />
 
-Hey, I’m Stephanie 👋
+Hey, I’m Stephanie.
 
-Software Developer · Curious Builder
+Software Developer
 
 Explore. Build. Learn. Repeat.
 
 </div>
+<br/>
 
-⸻
+I’m a developer who loves turning ideas into reality. I’ve been exploring code since I was 8, and I’m still discovering new things to build.
 
-I’m a developer driven by curiosity and the excitement of turning ideas into reality.
+I’m particularly interested in Artificial Intelligence & Machine Learning, while exploring different areas of software development.
 
-I’ve been exploring code since I was 8, and I still love experimenting, building things and discovering new possibilities in technology.
+Exploring
 
-I’m particularly interested in Artificial Intelligence & Machine Learning, while exploring the wider software development landscape.
-
-Currently Exploring
-
-* Artificial Intelligence & Machine Learning
-* Frontend Development
-* Software Engineering
-* Emerging technologies and creative ideas
+AI & Machine Learning · Frontend Development · Software Engineering · Emerging Technologies
 
 Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,git,github,vite&theme=light" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,git,github,vite&theme=dark" />
 </div>
 
-A Little Philosophy
+Philosophy
 
 <div align="center">
 
@@ -38,14 +32,14 @@ Learn by building. Experiment without limits. Keep exploring.
 
 </div>
 
-Find Me Around the Web
+Around the Web
 
 <div align="center">
 
 Portfolio · GitHub · X
 
+</div>
+<div align="center">
 <br/>
-
-Still curious. Still building.
-
+<img src="assets/cloud.gif" width="120" alt="Clouds" />
 </div>
